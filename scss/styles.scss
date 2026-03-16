@@ -1,0 +1,17 @@
+$amarillo: yellow;
+$rojo: red;
+$verde: green;
+
+@mixin estiloGeneral {
+
+    margin: 20px;
+    padding: 20px;
+    background-color: $amarillo;
+
+}
+
+body {
+
+    @include estiloGeneral;
+
+}
